@@ -14,6 +14,8 @@ Prendre le premier test qui distingue deux causes. Les observations ci-dessous n
 | Ping en échec, application joignable | Rejouer le geste métier ; un échec ICMP isolé ne l’invalide pas. | [Réseau](reseau.md) |
 | VPN connecté, intranet bloqué | Vérifier DNS interne puis route vers l’IP, notamment en cas de chevauchement de plages. | [Réseau](reseau.md) |
 | AD introuvable à la jonction | Vérifier les DNS internes et les SRV puis le journal NetSetup et son code. | [Identité](identite.md) |
+| Linux résout l’utilisateur AD mais la connexion est refusée | Contrôler la politique realmd/SSSD et les journaux de session ; `id` valide la résolution d’identité, pas PAM. | [Windows/Linux/Scribe](domaines-samba-scribe.md#linux) |
+| Poste d’un établissement Scribe à préparer | Identifier le module et la version ; suivre la procédure académique, pas la jonction AD générique. | [Windows/Linux/Scribe](domaines-samba-scribe.md) |
 | GPO absente pour une personne | Comparer RSoP utilisateur/ordinateur, OU, filtrage et loopback. | [Identité](identite.md) |
 | GPO déclarée mais lecteur absent | Tester UNC dans la session et vérifier ciblage/mappage de la préférence. | [Identité](identite.md) |
 | Mot de passe valide mais compte verrouillé à nouveau | Relever les horaires et chercher les anciens usages de la session avec l’équipe identité. | [Identité](identite.md) |

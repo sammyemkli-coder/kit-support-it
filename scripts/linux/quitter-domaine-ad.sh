@@ -27,7 +27,7 @@ $secours || erreur 'Valider une connexion administrateur locale avant --secours-
 (( EUID == 0 )) || erreur 'Opération locale : utiliser sudo depuis la console.'
 command -v realm >/dev/null || erreur 'Prérequis absent : realmd.'
 actuel=$(realm list --name-only)
-printf '%s\n' "$actuel" | grep -Fxiq -- "$domaine" || erreur 'Le domaine AD/SSSD demandé ne figure pas dans les inscriptions locales.'
+grep -Fxiq -- "$domaine" <<< "$actuel" || erreur 'Le domaine AD/SSSD demandé ne figure pas dans les inscriptions locales.'
 realm "${args[@]}"
 realm list
 printf '%s\n' 'Vérifier la connexion locale et faire traiter l’objet ordinateur selon la politique du site.'
