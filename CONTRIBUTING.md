@@ -7,6 +7,7 @@ Pour un script : un fichier autonome, paramètres documentés, pas de secret ni 
 ```text
 powershell.exe -NoProfile -File tests/Test-Scripts.ps1
 powershell.exe -NoProfile -File tests/Test-DomainWindows.ps1
+powershell.exe -NoProfile -File tests/Test-DiagnosticsTerrain.ps1
 bash tests/test-domain-linux.sh
 python tests/check-doc-links.py
 ```

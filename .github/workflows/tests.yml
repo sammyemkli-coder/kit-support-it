@@ -12,6 +12,7 @@ jobs:
         run: |
           ./tests/Test-Scripts.ps1
           ./tests/Test-DomainWindows.ps1
+          ./tests/Test-DiagnosticsTerrain.ps1
   linux:
     runs-on: ubuntu-24.04
     steps:
