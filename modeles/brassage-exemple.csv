@@ -1,0 +1,4 @@
+Prise;Baie;Panneau;PortPanneau;Switch;PortSwitch;VLAN
+A-R12-01;BAIE-A;PP01;17;SW-A;Gi1/0/08;120
+A-R12-02;BAIE-A;PP01;18;SW-A;Gi1/0/09;120
+A-R13-01;BAIE-A;PP01;19;SW-A;Gi1/0/10;140

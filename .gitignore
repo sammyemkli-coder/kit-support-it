@@ -1,0 +1,4 @@
+*.local.*
+rapports/
+Thumbs.db
+.DS_Store
