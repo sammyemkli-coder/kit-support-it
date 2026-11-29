@@ -6,8 +6,8 @@ Les scénarios d’école, d’entreprise et de lab sont fictifs. Ne pas utilise
 
 **Données de départ.** VLAN pédagogique 120 : `192.0.2.0/24`. Le poste indique `198.51.100.27/24` sur Ethernet. La prise voisine fonctionne pour le même poste.
 
-1. Exécuter `Test-SubnetIPv4.ps1 -Adresse 198.51.100.27 -SousReseau 192.0.2.0/24`. Attendu : hors plage. Noter ce que le résultat n’établit pas : le port effectif et la cause de l’écart.
-2. Copier le [plan fictif](../modeles/brassage-exemple.csv) dans le répertoire de travail. Exécuter `Test-PlanBrassage.ps1 -FichierCsv .\brassage-exemple.csv`. Modifier **une copie** pour réutiliser le même port de switch sur deux prises. Attendu : doublon signalé. Même un CSV valide ne garantit pas le brassage réel.
+1. Depuis le dossier du script, exécuter `.\Test-SubnetIPv4.ps1 -Adresse 198.51.100.27 -SousReseau 192.0.2.0/24`. Attendu : hors plage. Noter ce que le résultat n’établit pas : le port effectif et la cause de l’écart.
+2. Copier le [plan fictif](../modeles/brassage-exemple.csv) dans le répertoire de travail. Exécuter `.\Test-PlanBrassage.ps1 -FichierCsv .\brassage-exemple.csv`. Modifier **une copie** pour réutiliser le même port de switch sur deux prises. Attendu : doublon signalé. Même un CSV valide ne garantit pas le brassage réel.
 3. Rédiger un [ticket](../modeles/ticket.md) avec prise, test, résultat et escalade. Critère de fin sur le terrain : bail correct et service métier accessible après l’intervention validée.
 
 ## Entreprise — le lecteur réseau a disparu après le VPN
