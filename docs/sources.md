@@ -2,7 +2,7 @@
 
 ## Métier et organisation
 
-- [France Compétences – technicien d’assistance en informatique](https://www.francecompetences.fr/recherche/RNCP/37681/) : assistance, incidents et demandes, mise en service du matériel, réseaux et intégration au domaine.
+- [France Compétences – technicien informatique de proximité](https://www.francecompetences.fr/recherche/rncp/40799/) et [fiche historique d’assistance informatique](https://www.francecompetences.fr/recherche/rncp/37681/) : assistance, suivi des incidents et mise en service des équipements.
 - [O*NET – Computer User Support Specialists](https://www.onetonline.org/link/details/15-1232.00) : le dépannage, l’installation du matériel, l’aide aux utilisateurs et la traçabilité des incidents donnent le périmètre de départ. Le référentiel décrit le métier ; ce dépôt ne prétend pas mesurer la fréquence de chaque panne.
 - [MSEndpointMgr / Intune](https://github.com/MSEndpointMgr/Intune) : inspiration pour le classement par tâche ; les outils du kit ne supposent pas Intune.
 - [PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs) : séparation des exemples exécutables et des explications ; sorties objets plutôt que tableaux formatés dans les scripts.

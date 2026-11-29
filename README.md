@@ -2,7 +2,7 @@
 
 **Carnet de terrain francophone et scripts autonomes pour le support informatique.** Une prise reçoit la mauvaise adresse, un lecteur réseau a disparu, une file d’impression est bloquée : partir du symptôme, faire un test qui départage les causes et savoir quand escalader.
 
-[Commencer par la FAQ](docs/faq.md) · [Choisir un script](scripts/README.md) · [Adapter à son environnement](docs/environnements.md) · [Voir les modèles](modeles/README.md)
+[Commencer par la FAQ](docs/faq.md) · [Choisir un script](scripts/README.md) · [Adapter à son environnement](docs/environnements.md) · [S’exercer sur des cas fictifs](docs/ateliers.md) · [Voir les modèles](modeles/README.md)
 
 | Situation | Ouvrir |
 |---|---|
