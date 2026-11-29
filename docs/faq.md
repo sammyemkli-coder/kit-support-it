@@ -33,4 +33,11 @@ Prendre le premier test qui distingue deux causes. Les observations ci-dessous n
 | Sauvegarde OK, restauration inconnue | Restaurer un fichier neutre vers une destination de test et l’ouvrir. | [Exploitation](exploitation.md) |
 | Suspicion de hameçonnage | Ne pas ouvrir ni transférer hors procédure ; noter l’heure et alerter le canal interne. | [Exploitation](exploitation.md) |
 
+## Quand le premier test ne suffit pas
+
+- [802.1X : client, certificat ou RADIUS ?](cas-terrain.md#c03--wi-fi-ou-ethernet-8021x-refusé)
+- [Lecteur absent seulement dans une salle](cas-terrain.md#c04--lecteur-présent-au-bureau-absent-en-salle)
+- [NAS accessible depuis les anciens postes seulement](cas-terrain.md#c07--nas-inaccessible-depuis-les-nouveaux-postes)
+- [Lien DFS en panne dans une seule agence](cas-terrain.md#c08--un-seul-site-ne-peut-plus-ouvrir-un-lien-dfs)
+
 [Remonter un cas sans données internes](../CONTRIBUTING.md)

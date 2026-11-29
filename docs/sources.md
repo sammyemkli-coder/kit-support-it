@@ -21,6 +21,14 @@ Aucun code de ces projets n’est incorporé.
 | Fichiers | [Dépannage SMB](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-smb-guidance), [Manuel Samba : testparm](https://www.samba.org/samba/docs/current/man-html/testparm.1.html) |
 | Exploitation | [ANSSI : guide d’hygiène informatique](https://cyber.gouv.fr/sites/default/files/2017/01/guide_hygiene_informatique_anssi.pdf) |
 
+## Repères pour les cas terrain
+
+Les [cas guidés](cas-terrain.md) sont fictifs : les sources documentent les mécanismes et les procédures, pas leur fréquence dans un parc.
+
+- **Écoles** : [CARINE et référentiel Wi-Fi du ministère de l’Éducation nationale](https://www.education.gouv.fr/les-referentiels-450069) · [authentification 802.1X et corrélation NPS](https://learn.microsoft.com/fr-fr/troubleshoot/windows-client/networking/802-1x-authentication-issues-troubleshooting).
+- **Partages et mappages** : [bouclage GPO](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-policy/group-policy-processing) · [accès DFSN](https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/dfsn-access-failures) · [signature SMB](https://learn.microsoft.com/en-us/windows-server/storage/file-server/smb-signing).
+- **Exploitation** : [résolution DNS sur VPN](https://learn.microsoft.com/en-us/windows/security/operating-system-security/network-security/vpn/vpn-name-resolution) · [dépannage de l’impression](https://learn.microsoft.com/en-us/troubleshoot/windows-server/printing/troubleshoot-printer-guidance).
+
 ## Intégration AD et EOLE
 
 - [Microsoft : Add-Computer](https://learn.microsoft.com/powershell/module/microsoft.powershell.management/add-computer?view=powershell-5.1) et [Remove-Computer](https://learn.microsoft.com/en-us/powershell/module/Microsoft.PowerShell.Management/remove-computer?view=powershell-5.1).
