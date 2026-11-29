@@ -1,0 +1,3 @@
+Prise;Baie;Panneau;PortPanneau;Switch;PortSwitch;VLAN
+A-01;B1;P1;01;SW01;Gi1/0/1;100
+A-01;B1;P1;01;SW01;Gi1/0/1;4095
